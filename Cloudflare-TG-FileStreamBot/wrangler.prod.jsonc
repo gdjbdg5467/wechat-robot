@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tg-filestreamer-workers",
+  "main": "src/index.ts",
+  "workers_dev": false,
+  "compatibility_date": "2026-12-04",
+  "compatibility_flags": ["nodejs_compat"],
+  "migrations": [
+    { "new_sqlite_classes": ["StreamSession"], "tag": "v1" }
+  ],
+  "durable_objects": {
+    "bindings": [
+      { "name": "STREAM_SESSION", "class_name": "StreamSession" }
+    ]
+  },
+  "vars": {
+    "HASH_LENGTH": "8"
+  },
+  "observability": { "enabled": true }
+}

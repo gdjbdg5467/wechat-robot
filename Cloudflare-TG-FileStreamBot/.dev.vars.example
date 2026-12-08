@@ -1,0 +1,8 @@
+API_ID=123456
+API_HASH=your_api_hash
+BOT_TOKEN=123456:your_bot_token
+OWNER_ID=6600692426
+BIN_CHANNEL=-1001234567890123
+WEBHOOK_SECRET=your_random_secret
+PUBLIC_URL=https://tg-filestreamer-workers.<your-subdomain>.workers.dev
+HASH_LENGTH=8

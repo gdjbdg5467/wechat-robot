@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+.env
+data/
+.DS_Store
+itchat*.png
+node_modules/
+admin/frontend/
+!admin/static/
